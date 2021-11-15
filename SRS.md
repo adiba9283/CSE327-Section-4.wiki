@@ -1,5 +1,5 @@
 # Software Requirements Specification
-## for
+# for
 # Student Learning Management System
 
 <br>
