@@ -1,4 +1,4 @@
-**Date/Location:** 05-Aug-2020, at 10:38 pm in Google Meet <br>
+**Date/Location:** 11-November-2021, at 10:38 pm in Google Meet <br>
 **Attendees:** Adiba Tabassum (AT), Nafisa Anjum Bristy (NAB), Trina Pandit (TP), Abdul Qaiyum Mohd (AQM) <br>
 **Start Time:** 10:38 pm <br>
 **End Time:** 11:55 pm <br>
