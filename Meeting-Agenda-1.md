@@ -1,5 +1,5 @@
 # Meeting Agenda
-**Date/Location:** 11-November-2021 at 10:38 in Google Meet
+**Date/Location:** 11-November-2021 in Google Meet
 
 **Information Updates/Reminders** <br>
 **=============================**
