@@ -149,7 +149,7 @@ As we know we are going through a world pandemic situation and maintaining home 
 
 ### 3.1	Functional Requirements
 
-1. **As a user**  <br>
+**1.** **As a user**  <br>
 **I want to** login as a Teacher/Student  <br>
 **so that,** I can use the platform to either teach/study respectively. <br>
 User has to provide his/her email and password to log in.
@@ -158,9 +158,11 @@ User has to provide his/her email and password to log in.
 * Valid user logged in and refer to home page.
 * If the login information is not correct, display message- <br>
                     **“Incorrect email or password. Try again.”** 
- 
 
-2. **As a user** <br>
+<br>
+
+
+**2.** **As a user** <br>
 **I want to** edit my profile <br>
 **so that,** I can change my profile information. 
 
@@ -171,7 +173,34 @@ User has to provide his/her email and password to log in.
 information remains same. Display message- <br>
                            **“You can’t change this information”**
 
-3. **As a user** <br>
+<br>
+
+
+**3.** **As a user** <br>
+**I want to** upload an Assignment <br>
+**so that,** I can evaluate the progression of the students in my course. 
+
+**Confirmation**
+* User has to upload either a PDF or a Docx file in the ‘Upload assignment’ section and click a button ‘Assign’. 
+* If the user tries to upload the Assignment in an empty class, the system will not show the ‘Assign’ button and display **“Class Empty”**
+* If the user tries to upload a file format which is not compatible, the file will not be uploaded and an error message- <br>
+ **“Please upload a compatible document”** will be shown
+
+<br>
+
+**4.** **As a user** <br>
+**I want to** submit an Assignment <br>
+**so that,** I can get marks which will later on be available in my Grade list for all the courses.
+
+**Confirmation**
+* User has to upload the solution to the assignment in the section where the teacher has uploaded that very assignment within due time.
+* If a user uploads after due time a message will be shown **“Late Submission”.**
+* If a user submits properly a message **‘successfully submitted’** will be shown.
+* If the file submitted by the user is not compatible or not in the right extension, the system will not accept the submission.
+
+<br>
+
+**5.** **As a user** <br>
 **I want to** see the Teachers/Students list <br>
 **so that,** I (teacher) can invite the students in my class or ask to join the class of my (student) desired teacher. 
 
@@ -179,28 +208,9 @@ information remains same. Display message- <br>
 * User (teacher) will see a list of students enrolled for the certain course and send them an invite to join the class as well as accept students into the class if they send a request.
 * User (student) will be able to accept the Teachers invites and also see which teachers are taking the same course in different sections so, they can enroll for their sections.
 
+<br>
 
-4. **As a user** <br>
-**I want to** upload an Assignment <br>
-**so that,** I can evaluate the progression of the students in my course. 
-
-**Confirmation**
-* User has to upload either a PDF or a Docx file in the ‘Upload assignment’ section and click a button ‘Assign’. 
-* User will set a due time for the assignments to be submitted.
-* If the file format is not compatible, the file will not be uploaded and an error message will be shown.
-
-
-5. **As a user** <br>
-**I want to** upload an Assignment <br>
-**so that,** I can evaluate the progression of the students in my course. 
-
-**Confirmation**
-* User has to upload either a PDF or a Docx file in the ‘Upload assignment’ section and click a button ‘Assign’. 
-* User will set a due time for the assignments to be submitted.
-* If the file format is not compatible, the file will not be uploaded and an error message will be shown.
-
-
-6. **As a user** <br>
+**6.** **As a user** <br>
 **I want to** submit grades <br>
 **so that,** I can tell the students how much marks they obtained in the assignments and exams.
 
@@ -209,8 +219,9 @@ information remains same. Display message- <br>
 * User will also have the option to submit marks to the class through Notice board. 
 * If marks are submitted once they can be edited by user(teacher) later on.
 
+<br>
 
-7. **As a user** <br>
+**7.** **As a user** <br>
 **I want to** check my grades <br>
 **so that,** I can use the system to find out my marks on the exams and assignments.
 
@@ -219,8 +230,9 @@ information remains same. Display message- <br>
 * User can check individual marks in every single exam as well as the combined Grade at the end of the final assessment. 
 * If the user fails or drops the course, “F” or “N/A” will be shown respectively.
 
+<br>
 
-8. **As a user** <br>
+**8.** **As a user** <br>
 **I want to** use a notification system <br>
 **so that,** I can tell the students about any emergency or sudden change of plans.
 
@@ -228,8 +240,9 @@ information remains same. Display message- <br>
 * User has to go in the Notice board option where they will get a slot to write the notice and post it.
 * If notice is posted, the students under that teacher will be notified immediately.
 
+<br>
 
-9. **As a user** <br>
+**9.** **As a user** <br>
 **I want to** send message to specific students <br>
 **so that,** I can tell them about their problems and issues clearly.
 
