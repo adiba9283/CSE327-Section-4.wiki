@@ -150,31 +150,34 @@ As we know we are going through a world pandemic situation and maintaining home 
 ### 3.1	Functional Requirements
 
 1. **As a user**  <br>
-**I want to** register as a Teacher/Student  <br>
-**so that,** I can use the platform to either teach/study respectively using the online student management system.
+**I want to** login as a Teacher/Student  <br>
+**so that,** I can use the platform to either teach/study respectively. <br>
+User has to provide his/her email and password to log in.
 
 **Confirmation**
-* User has to use his/her email to register and choose a password of their choice.
-* If user is already registered, they can login directly and join the system as a teacher or student respectively.
-* If password provided by user during registration is shorter than 8 characters, the system will ask to provide a longer password. 
-
+* Valid user logged in and refer to home page.
+* If the login information is not correct, display message- <br>
+                    **“Incorrect email or password. Try again.”** 
+ 
 
 2. **As a user** <br>
+**I want to** edit my profile <br>
+**so that,** I can change my profile information. 
+
+**Confirmation**
+* If a user provides changeable new information to update profile, display massage- <br>
+                 **“Updated Successfully”**
+* If a user provides unchangeable new information to update profile, previous
+information remains same. Display message- <br>
+                           **“You can’t change this information”**
+
+3. **As a user** <br>
 **I want to** see the Teachers/Students list <br>
 **so that,** I (teacher) can invite the students in my class or ask to join the class of my (student) desired teacher. 
 
 **Confirmation**
 * User (teacher) will see a list of students enrolled for the certain course and send them an invite to join the class as well as accept students into the class if they send a request.
 * User (student) will be able to accept the Teachers invites and also see which teachers are taking the same course in different sections so, they can enroll for their sections.
- 
-
-3. **As a user** <br>
-**I want to** edit my profile <br>
-**so that,** I can change my password and update my profile picture. 
-
-**Confirmation**
-* User can upload their profile picture and edit it anytime to change it.
-* User can edit password if necessary.
 
 
 4. **As a user** <br>
