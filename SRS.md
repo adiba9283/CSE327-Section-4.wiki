@@ -201,6 +201,41 @@ information remains same. Display message- <br>
 <br>
 
 **5.** **As a user** <br>
+**I want to** submit grades <br>
+**so that,** I can tell the students how much marks they obtained in the assignments and exams.
+
+**Confirmation**
+* User (as a teacher) has to upload marks of the Assignment, Quiz and other assessments. There will be a slot to add marks right where the assessment was initially posted by the user.
+* If the user submits grade properly a message **‘successfully submitted’** will be shown.
+* If user gives marks using text other than integer number, then a message "Error format" will be shown. 
+* If marks are submitted once they can be edited by user(teacher) later on.
+
+<br>
+
+**6.** **As a user** <br>
+**I want to** check my grades <br>
+**so that,** I can use the system to find out my marks on the exams and assignments.
+
+**Confirmation**
+* User (as a student) has to click on the Grades option to check his/her marks.
+* User can check individual marks in every single exam as well as the combined Grade at the end of the final assessment. 
+* If the user misses any kind of exam or any assignment, **"Absent"** or **"N/A"** will be shown instead of showing grades.
+* If the user fails or drops the course, **“F”** or **“N/A”** will be shown respectively.
+
+<br>
+
+**7.** **As a user** <br>
+**I want to** send message to specific students <br>
+**so that,** I can contact them and tell them about their problems and issues clearly.
+
+**Confirmation**
+* User has to go in the Inbox option where they will get the list of students in their class. They will be able to text the students individual.
+* There will be limitations of max 20 sentences. If the user writes messages which crosses 20 sentences, a message **"Max 20 sentences only"** will be shown.
+* The user cannot only send a single letter to any students for example "k". A message **"You have to complete at least a sentence"** will be shown.
+
+<br>
+
+**8.** **As a user** <br>
 **I want to** see the Teachers/Students list <br>
 **so that,** I (teacher) can invite the students in my class or ask to join the class of my (student) desired teacher. 
 
@@ -210,29 +245,8 @@ information remains same. Display message- <br>
 
 <br>
 
-**6.** **As a user** <br>
-**I want to** submit grades <br>
-**so that,** I can tell the students how much marks they obtained in the assignments and exams.
 
-**Confirmation**
-* User has to upload marks of the Assignment, Quiz and other assessments. There will be a slot to add marks right where the assessment was initially posted by the user.
-* User will also have the option to submit marks to the class through Notice board. 
-* If marks are submitted once they can be edited by user(teacher) later on.
-
-<br>
-
-**7.** **As a user** <br>
-**I want to** check my grades <br>
-**so that,** I can use the system to find out my marks on the exams and assignments.
-
-**Confirmation**
-* User has to click on the Grades option to check his/her marks.
-* User can check individual marks in every single exam as well as the combined Grade at the end of the final assessment. 
-* If the user fails or drops the course, “F” or “N/A” will be shown respectively.
-
-<br>
-
-**8.** **As a user** <br>
+**9.** **As a user** <br>
 **I want to** use a notification system <br>
 **so that,** I can tell the students about any emergency or sudden change of plans.
 
@@ -241,13 +255,6 @@ information remains same. Display message- <br>
 * If notice is posted, the students under that teacher will be notified immediately.
 
 <br>
-
-**9.** **As a user** <br>
-**I want to** send message to specific students <br>
-**so that,** I can tell them about their problems and issues clearly.
-
-**Confirmation**
-* User has to go in the Inbox option where they will get the list of students in their class. They will be able to text the students individual. 
 
 
 ### 3.2	Non-Functional Requirements
