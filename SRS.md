@@ -207,7 +207,7 @@ information remains same. Display message- <br>
 **Confirmation**
 * User (as a teacher) has to upload marks of the Assignment, Quiz and other assessments. There will be a slot to add marks right where the assessment was initially posted by the user.
 * If the user submits grade properly a message **‘successfully submitted’** will be shown.
-* If user gives marks using text other than integer number, then a message "Error format" will be shown. 
+* If user gives marks using text other than integer number, then a message **"Error format"** will be shown. 
 * If marks are submitted once they can be edited by user(teacher) later on.
 
 <br>
