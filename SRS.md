@@ -236,23 +236,36 @@ information remains same. Display message- <br>
 <br>
 
 **8.** **As a user** <br>
-**I want to** see the Teachers/Students list <br>
-**so that,** I (teacher) can invite the students in my class or ask to join the class of my (student) desired teacher. 
+**I want to** see the Students list <br>
+**so that,** I can invite the students in my class. 
 
 **Confirmation**
 * User (teacher) will see a list of students enrolled for the certain course and send them an invite to join the class as well as accept students into the class if they send a request.
-* User (student) will be able to accept the Teachers invites and also see which teachers are taking the same course in different sections so, they can enroll for their sections.
+* If a user (student) cannot enroll in the class by the given invitation, user (teacher) can enroll them manually.
+* If any student who is not enrolled in the certain course but still join the class, user(teacher) will be able to remove that student from the class.
 
 <br>
 
-
 **9.** **As a user** <br>
+**I want to** see the Teacher's list <br>
+**so that,** I can ask to join the class of my desired teacher.
+
+**Confirmation**
+* User (student) will be able to accept the Teachers invites and also see which teachers are taking the same course in different sections so, they can enroll for their sections.
+* If user (student) enrolls in a wrong course, he/she will be able to leave that course.
+* If needed user (student) will able to send mail to the teacher from the list.
+
+
+
+**10.** **As a user** <br>
 **I want to** use a notification system <br>
 **so that,** I can tell the students about any emergency or sudden change of plans.
 
 **Confirmation**
 * User has to go in the Notice board option where they will get a slot to write the notice and post it.
 * If notice is posted, the students under that teacher will be notified immediately.
+* Also, there will be a comment section where the users will be able to ask questions or write their queries about the notice.
+
 
 <br>
 
