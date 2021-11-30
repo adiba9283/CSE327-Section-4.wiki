@@ -1,1 +1,0 @@
-![use case](https://github.com/adiba9283/ui-image/blob/main/261076889_645501213110999_8237178093108436554_n.png)
