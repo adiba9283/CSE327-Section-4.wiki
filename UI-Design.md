@@ -1,3 +1,37 @@
 ### LOGIN
 
 ![LOGIN](https://github.com/adiba9283/ui-image/blob/main/262062051_1623936564609639_7974059405132652986_n.jpg)
+
+### CREATE PROFILE
+
+![CREATE ACCOUNT](https://github.com/adiba9283/ui-image/blob/main/261992873_4542000992548670_857601384476128161_n.jpg)
+
+### DELETE PROFILE
+
+![DELETE](https://github.com/adiba9283/ui-image/blob/main/261966034_396522635503513_3613946162428675524_n.jpg)
+
+### EDIT PROFILE
+
+![DELETE](https://github.com/adiba9283/ui-image/blob/main/261962829_464964974993863_2442441031654449587_n.jpg)
+
+
+### SUBMIT AND CHECK GRADE
+
+![SUBMIT AND CHECK GRADE](https://github.com/adiba9283/ui-image/blob/main/261958394_427426092207106_5598233041649145269_n.jpg)
+
+
+### TEACHERS AND STUDENTS LIST
+
+![LIST](https://github.com/adiba9283/ui-image/blob/main/261958394_427426092207106_5598233041649145269_n.jpg)
+
+### NOTIFICATION
+
+![NOTIFICATION](https://github.com/adiba9283/ui-image/blob/main/260151438_185638417033197_5595051476629937653_n.jpg)
+
+### UPLOAD ASSIGNMENT
+
+![UPLOAD ASSIGN](https://github.com/adiba9283/ui-image/blob/main/261324074_965195971018168_3979898044736714374_n.jpg)
+
+### SUBMIT ASSIGNMENT
+
+![SUBMIT ASSIGN](https://github.com/adiba9283/ui-image/blob/main/261375561_573507533716436_6434538170306308125_n.jpg)
