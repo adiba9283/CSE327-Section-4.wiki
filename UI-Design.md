@@ -22,7 +22,7 @@
 
 ### TEACHERS AND STUDENTS LIST
 
-![LIST](https://github.com/adiba9283/ui-image/blob/main/261958394_427426092207106_5598233041649145269_n.jpg)
+![LIST](https://github.com/adiba9283/ui-image/blob/main/261666291_360235032539827_3083000425184206248_n.jpg)
 
 ### NOTIFICATION
 
