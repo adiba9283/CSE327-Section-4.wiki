@@ -23,7 +23,7 @@
 |     Use case diagram    |   AQM,AT,TP,NAB                 |30/11/2021|
 |     Use case details      |   AQM,AT,TP,NAB               |30/11/2021	|
 |     Create a Draft UI Design for "Login" Use Case           |   TP                       |30/11/2021  |
-|     Create a Draft UI Design for "Login" Use Case           |   TP                       |30/11/2021  |
+|     Create a Draft UI Design for "Edit Account" Use Case    |   TP                       |30/11/2021  |
 |     Create a Draft UI Design for "Create Account" Use Case  |   TP                       |30/11/2021  |
 |     Create a Draft UI Design for "Delete Account" Use Case  |   TP                       |30/11/2021	|
 |     Create a Draft UI Design for "Submit and Check Grade" Use Case         |   AT          |30/11/2021|
