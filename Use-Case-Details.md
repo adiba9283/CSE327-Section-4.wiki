@@ -197,3 +197,195 @@ anything.
 3. Exception: Cannot comment on the post.
 
 
+### Title: Submit marks of enrolled students
+
+**Actor: User -Teacher**
+
+**Scenario:**
+
+1.	User has to put a certain students obtained marks in the required section.
+2.	If the required section is not showing any marks upload slot, it means the student has dropped the course.
+3.	If the number of students is zero, the system will not show that class in the Marks submission page at all.
+
+**Exception:**
+
+1.	Too many server requests are not controllable for the server.
+2.	Too many users at a same time can cause server traffic.
+3.	User Input error.
+
+**Precondition:**
+
+1.	Users are taking full-fledged classes with multiple students.
+2.	User uploading marks of students enrolled have completed the whole semester.
+3.	Users have devices that support internet service.
+4.	Users have internet connection.
+5.	Users are familiar with uploading procedure.
+
+
+**Post condition:**
+
+1.	Successful: User can get the confirmation Marks submitted successfully.
+2.	Unsuccessful: User can’t get the confirmation and an error message will pop up asking to try again.
+3.	Exception: Stay in the same page if possible.
+
+
+### Title: Check marks of a completed course
+
+**Actor: User -Student**
+
+**Scenario:**
+
+1.	User has to login with his/her respective account and navigate to the Mark list page.
+2.	User has to choose which course marks they want to see.
+3.	If the marks are not accessible, the user should understand that their profile is yet to be updated by the instructor.
+
+**Exception:**
+
+1.	Too many server requests are not controllable for the server.
+2.	Too much user at a same time can cause server traffic.
+3.	User Input error.
+
+**Precondition:**
+
+1.	Users has to be a student enrolled under the faculty.
+2.	Users have devices that support internet service.
+3.	Users have internet connection.
+4.	Users are familiar with web applications and use of the intuitive system.
+5.	User is registered on the system.
+
+**Postcondition:**
+
+1.	Successful: User can see his/her marks successfully.
+2.	Unsuccessful: Due to server problem user is unable to access the marks list page. User will see an error message saying try again.
+3.	Exception: Stay in the same page if possible.
+
+
+### Title: Send message from inbox.
+
+**Actor: User -Teacher**
+
+**Scenario:**
+
+1.	User has to search the student based on their ID and name.
+2.	User has to click on the students ID and type the message in the designated box.
+3.	User can view previously sent messages if any.
+4.	User can only send messages to students if they are enrolled into the users’ respective courses. 
+
+**Exception:**
+
+1.	Too many server requests are not controllable for the server.
+2.	Too many message attempts at a time can cause server traffic.
+3.	User Input error.
+
+**Precondition:**
+
+1.	Users have devices that support internet service.
+2.	Users have internet connection.
+3.	Users are familiar with web browsing and can interact with web application.
+4.	User has to be registered on the system.
+
+**Postcondition:**
+
+1.	Successful: User can relay messages or information to students personally in a private manner.
+2.	Unsuccessful: Due to server problem user cannot send the desired message. User can see an error message asking to try again.
+3.	Exception: Stay in the same page if possible.
+
+
+### Title: Assign a task for the students
+
+**Actor: User -Teacher**
+
+**Scenario:**
+
+1.	User has to navigate himself/herself to the Upload assignment section and upload a pdf of the required assignment.
+2.	If the required section is not showing any assignment upload slot, it means the student has dropped the course.
+3.	If the number of students is zero, the system will not show that class in the Marks submission page at all.
+
+**Exception:**
+
+1.	Too many server requests are not controllable for the server.
+2.	Too many users at a same time can cause server traffic.
+3.	User Input error.
+
+**Precondition:**
+
+1.	Users are taking full-fledged classes with multiple students.
+2.	User uploading assignment for students must be enrolled.
+3.	Users have devices that support internet service.
+4.	Users have internet connection.
+5.	Users are familiar with uploading procedure.
+
+**Post condition:**
+
+1.	Successful: User gets confirmation that the Task has been posted successfully.
+2.	Unsuccessful: User can’t get the confirmation and an error message will pop up asking to try again.
+3.	Exception: Stay in the same page if possible.
+
+### Title: Submission of a due assignment
+
+**Actor: User -Student**
+
+**Scenario:**
+
+1.	User has to login with his/her respective account and navigate to the Class assignment section.
+2.	User has to choose which assignment they want to submit.
+3.	User has to upload the task in the designated place for the certain assignment.
+4.	If the assignment is not uploading it means the due time is over.
+
+**Exception:**
+
+1.	Too many server requests are not controllable for the server.
+2.	Too much user at a same time can cause server traffic.
+3.	User Input error.
+
+**Precondition:**
+
+1.	Users has to be a student enrolled in the course.
+2.	User has to upload within due time.
+3.	Users have devices that support internet service.
+4.	Users have internet connection.
+5.	Users are familiar with web applications and use of the intuitive system.
+6.	User is registered on the system.
+
+**Postcondition:**
+
+1.	Successful: User can see the submitted assignment notification.
+2.	Unsuccessful: Due to server problem user is unable to access the submission page. User will see an error message saying try again.
+3.	Exception: Stay in the same page if possible.
+
+
+### Title: View submitted assignments and tasks
+
+**Actor: User -Teacher**
+
+**Scenario:**
+
+1.	User has to look for the required Assignment submissions done by the students according to the sections and course.
+2.	User has to click on the submitted tasks to evaluate them.
+3.	User can view the question of the tasks along with the answers.
+4.	If a student did not submit a task, their information will be highlighted alongside the other students. 
+
+**Exception:**
+
+1.	Too many server requests are not controllable for the server.
+2.	Too many message attempts at a time can cause server traffic.
+3.	User Input error.
+
+**Precondition:**
+
+1.	User has to assign a task beforehand for the students to then submit.
+2.	Users have internet connection.
+3.	Users are familiar with web browsing and can interact with web application.
+4.	User has to be registered on the system.
+5.	User has to conduct classes with students enrolled under them.
+
+**Postcondition:**
+
+1.	Successful: User can see the submitted assignments in order to evaluate and grade them.
+2.	Unsuccessful: Due to server problem user cannot see the submitted assignments. User can see an error message asking to try again.
+3.	Exception: Stay in the same page if possible.
+
+
+
+
+
