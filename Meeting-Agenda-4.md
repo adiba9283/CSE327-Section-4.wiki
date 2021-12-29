@@ -12,7 +12,6 @@
 
 * Discussing about the Unit Testing process.
 * Fixing some code errors.
-* Virtual environment error fixing.
 
 
 ### General Items <br>
